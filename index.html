@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e5f8f5">
+<title>복셀 게임 스튜디오</title>
+<meta name="description" content="디펜스, 레이싱, 하늘탑, 던전과 별빛 슈팅을 플레이하며 나만의 복셀 게임을 만드는 시작점.">
+<link rel="icon" href="assets/play/pad.svg">
+<link rel="stylesheet" href="assets/fonts/pretendard-1.3.9/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="assets/fonts/jua-v18/jua.css">
+<link rel="stylesheet" href="studio.css">
+<script defer src="src/catalog.js"></script>
+<script defer src="src/audio.js"></script>
+<script defer src="src/studio.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+ <symbol id="start" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4Q6 2 8 3l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"/></symbol>
+ <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q9 3 2 5v14q7-2 10 1 3-3 10-1V5q-7-2-10 1v14"/></symbol>
+ <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></symbol>
+ <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM17 9l5 6m0-6-5 6"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5" d="M8 5v14M16 5v14"/></symbol>
+ <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+</svg>
+<main id="lobby" hidden>
+ <div class="board">
+  <div class="heading">
+   <h1><img src="assets/play/pad.svg" alt=""><span>복셀 게임 <em>스튜디오</em></span></h1>
+   <label class="grade"><svg><use href="#book"/></svg>문제 수준
+    <select id="level"><option value="3">초등 3–4학년</option><option value="5">초등 5–6학년</option><option value="7">중학생</option><option value="10">고등학생</option></select>
+   </label>
+  </div>
+  <article id="poster">
+   <img class="cover" alt="">
+   <div class="info" aria-live="polite">
+    <div class="tag"></div>
+    <h2></h2>
+    <p></p>
+   </div>
+   <button id="launch" class="gold"><svg><use href="#start"/></svg>바로 시작</button>
+  </article>
+  <nav id="games" aria-label="게임 고르기"></nav>
+ </div>
+</main>
+<section id="stage" aria-label="게임 화면" hidden>
+ <canvas id="field" aria-label="3D 놀이 공간" tabindex="0"></canvas>
+ <div id="hud">
+  <button id="back" class="glass" aria-label="게임 목록으로"><svg><use href="#arrow"/></svg></button>
+  <div id="stats" class="glass"><div></div><i></i></div>
+  <div class="tools"><span id="time" class="glass"><svg><use href="#clock"/></svg><b></b></span><button id="music" class="glass" aria-label="배경음악 끄기"><svg viewBox="0 0 24 24"><path d="M9 17V6l12-3v11M9 10l12-3"/><ellipse cx="5.5" cy="18" rx="3.5" ry="3"/><ellipse cx="17.5" cy="15" rx="3.5" ry="3"/></svg></button><button id="audio" class="glass" aria-label="효과음 끄기"><svg><use href="#volume"/></svg></button><button id="pauseBtn" class="glass" aria-label="일시정지"><svg><use href="#pause"/></svg></button></div>
+ </div>
+ <div id="meter" class="glass" hidden><span></span><i></i></div>
+ <div id="combo" hidden></div>
+ <div id="toast" role="status" hidden></div>
+ <p id="tip" class="glass"></p>
+ <div id="stick" aria-label="이동 조이스틱" hidden><i></i></div>
+ <div id="buttons"></div>
+</section>
+<p id="wait" role="status" hidden>게임을 불러오는 중…</p>
+<dialog id="sheet" aria-labelledby="headline"></dialog>
+<noscript>게임을 하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+</body></html>

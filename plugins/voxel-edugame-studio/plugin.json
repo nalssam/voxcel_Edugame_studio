@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "voxel-edugame-studio",
+  "version": "0.1.0",
+  "description": "복셀 웹 게임의 기획, Three.js 구현, UI, 플레이테스트를 위한 Game Studio 스킬 다섯 가지",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": ["voxel", "threejs", "webgl", "game-studio", "playtest"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Voxel Edugame Studio",
+        "shortDescription": "복셀 게임 기획부터 플레이테스트까지",
+        "developerName": "nalssam",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

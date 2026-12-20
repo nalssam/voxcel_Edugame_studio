@@ -1,0 +1,14 @@
+{
+  "name": "voxel-game-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "독서숲마을의 3D 게임 다섯 종에서 출발한 독립 복셀 게임 스타터",
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "build": "node tools/build.mjs",
+    "start": "node tools/build.mjs && node tools/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

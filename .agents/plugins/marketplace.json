@@ -1,0 +1,20 @@
+{
+  "name": "nalssam-voxel",
+  "interface": {
+    "displayName": "복셀 에듀게임 스튜디오"
+  },
+  "plugins": [
+    {
+      "name": "voxel-edugame-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/voxel-edugame-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
