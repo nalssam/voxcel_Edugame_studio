@@ -40,7 +40,7 @@ Vercel에서 Git 저장소를 연결하면 main을 업데이트할 때 빌드할
 
 스킬은 [voxel-project-studio](.agents/skills/voxel-project-studio/SKILL.md), [game-agent](.agents/skills/game-agent/SKILL.md)에 있습니다. Codex가 스킬을 자동으로 찾지 못하면 해당 `SKILL.md` 경로를 첫 메시지에 지정하세요. [AGENTS.md](AGENTS.md)는 저장소의 작업 안내입니다.
 
-[Cloud 실행](CLOUD.md) · [Claude Code 지침](CLAUDE.md) · [Game Studio 스킬 다섯 가지](docs/skills.md)
+[Cloud 실행](CLOUD.md) · [Claude Code 지침](CLAUDE.md) · [Game Studio 스킬 다섯 가지](docs/skills.md) · [복셀 스타일 리스타일 프롬프트](docs/prompts/README.md)
 
 ## 내 게임으로 개조
 
