@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gamedev-skills",
+  "version": "0.1.0",
+  "description": "타격감, 카메라, 성능, 물리, 레벨, 장르별 설계 등 웹 복셀 게임에 쓸 수 있는 게임 개발 스킬 29개",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "game-feel",
+    "level-design",
+    "genre",
+    "threejs"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Gamedev Skills",
+        "shortDescription": "게임 설계와 장르별 스킬",
+        "developerName": "Abhishek Barali and contributors",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

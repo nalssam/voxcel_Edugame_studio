@@ -13,6 +13,11 @@
 | 실제 브라우저 플레이 검수 | [game-playtest](plugins/voxel-edugame-studio/skills/game-playtest/SKILL.md) |
 | 복셀 스타일 입히기 | [voxel-style](plugins/voxel-edu-kit/skills/voxel-style/SKILL.md) |
 | 복셀 모형(.vox) 제작 | [voxel-modeling](plugins/voxel-modeling/skills/voxel-modeling/SKILL.md) |
+| 복셀 색과 해상도, 모형 설계 | [voxel-art](plugins/voxel-art/skills/voxel-art/SKILL.md) |
+| 메싱, 프레임이 떨어지는 문제 | [voxel-meshing](plugins/voxel-engine-kit/skills/voxel-meshing/SKILL.md) |
+| 청크 로딩, 블록 충돌과 파괴 | [voxel-world](plugins/voxel-engine-kit/skills/voxel-world/SKILL.md) |
+| 부품 리깅, GLB·FBX 변환 | [voxel-rig-export](plugins/voxel-engine-kit/skills/voxel-rig-export/SKILL.md) |
+| 타격감, 카메라 흔들림 | [game-feel](plugins/gamedev-skills/skills/game-feel/SKILL.md) |
 | 별도의 새 Three.js 게임 프로젝트 | [threejs-game-director](plugins/threejs-game-skills/skills/threejs-game-director/SKILL.md) |
 | 효과음 | [plinkfx](plugins/plinkfx/skills/plinkfx/SKILL.md) |
 | 수업 게이미피케이션 설계 | [gamify-plan](plugins/voxel-edu-kit/skills/gamify-plan/SKILL.md) |

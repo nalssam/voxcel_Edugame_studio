@@ -1,0 +1,14 @@
+{
+  "name": "game-studio-agents",
+  "version": "1.3.0",
+  "description": "기획, 레벨, 아트, 사운드, 이야기, UI, 성능, 접근성을 맡는 게임 스튜디오 에이전트 17명",
+  "author": {
+    "name": "Donchitos"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "game-design",
+    "agents"
+  ]
+}

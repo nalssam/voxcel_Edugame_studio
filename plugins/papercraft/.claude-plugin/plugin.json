@@ -1,0 +1,15 @@
+{
+  "name": "papercraft",
+  "version": "0.6.0",
+  "description": "팝업북 종이 공예 느낌의 게임, 장면, 웹 페이지, 영상을 만드는 스킬",
+  "author": {
+    "name": "Shikhar"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "papercraft",
+    "threejs",
+    "popup"
+  ]
+}

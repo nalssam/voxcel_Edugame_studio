@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "blender-voxel-export",
+  "version": "1.3.3",
+  "description": "Blender에서 리깅, 애니메이션, 최적화, GLB·FBX 내보내기를 하는 스킬 여섯 가지",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "blender",
+    "rigging",
+    "glb",
+    "fbx"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Blender Export",
+        "shortDescription": "리깅과 GLB·FBX 변환",
+        "developerName": "EL4CTEO",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

@@ -13,5 +13,13 @@
 | plinkfx 코드와 스킬 | MIT · [출처](plugins/plinkfx/UPSTREAM.md) · [LICENSE](plugins/plinkfx/LICENSE) |
 | plinkfx 소리 정의 303개 | CC0 1.0 · [LICENSE-SOUNDS](plugins/plinkfx/LICENSE-SOUNDS) |
 | Lesson in Game | MIT · [출처](plugins/lesson-in-game/UPSTREAM.md) · [LICENSE](plugins/lesson-in-game/LICENSE) |
+| voxel-art | Apache-2.0 · [출처](plugins/voxel-art/UPSTREAM.md) · [LICENSE](plugins/voxel-art/LICENSE) |
+| gamedev-skills (스킬 29개) | Apache-2.0 · [출처](plugins/gamedev-skills/UPSTREAM.md) · [LICENSE](plugins/gamedev-skills/LICENSE) · [NOTICE](plugins/gamedev-skills/NOTICE) |
+| game-perf | MIT · [출처](plugins/game-perf/UPSTREAM.md) · [LICENSE](plugins/game-perf/LICENSE) |
+| papercraft | MIT · [출처](plugins/papercraft/UPSTREAM.md) · [LICENSE](plugins/papercraft/LICENSE) |
+| Claude Code Game Studios 에이전트 17개 | MIT · [출처](plugins/game-studio-agents/UPSTREAM.md) · [LICENSE](plugins/game-studio-agents/LICENSE) |
+| Blender 스킬 6개 | MIT · [출처](plugins/blender-voxel-export/UPSTREAM.md) · [LICENSE](plugins/blender-voxel-export/LICENSE) |
+| Bevy 복셀 스킬 3개 | MIT · [출처](plugins/bevy-voxel/UPSTREAM.md) · [LICENSE](plugins/bevy-voxel/LICENSE) |
+| 미코노스 섬 프롬프트 | MIT · [출처](docs/prompts/mykonos-island/README.md) · [LICENSE](docs/prompts/mykonos-island/LICENSE) |
 
 독서숲마을에서 이식한 자체 코드, 시각 에셋, 문항과 이 스타터에 대해 별도의 공개 재배포 라이선스를 지정하지 않았습니다. 새 저장소를 공개할 때 다른 사람이 수정하거나 재배포할 수 있는 범위를 정해 주세요.

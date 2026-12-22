@@ -1,0 +1,15 @@
+{
+  "name": "voxel-art",
+  "version": "0.1.0",
+  "description": "팔레트, 해상도, 실루엣, 프레임 애니메이션, 메시 변환, 엔진 연동을 다루는 복셀 아트 스킬",
+  "author": {
+    "name": "Vibeship, omer-metin"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "voxel",
+    "magicavoxel",
+    "palette"
+  ]
+}

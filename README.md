@@ -42,7 +42,7 @@ Vercel에서 Git 저장소를 연결하면 main을 업데이트할 때 빌드할
 
 [Cloud 실행](CLOUD.md) · [Claude Code 지침](CLAUDE.md) · [Game Studio 스킬 다섯 가지](docs/skills.md) · [복셀 스타일 리스타일 프롬프트](docs/prompts/README.md)
 
-[더한 재료와 스킬 목록](docs/materials.md) · 복셀 모형 제작, Three.js 게임 스킬, 효과음 303개, 반 전체 퀴즈 게임, 수업 게이미피케이션 설계
+[더한 재료와 스킬 목록](docs/materials.md) · 복셀 모형과 메싱, 청크와 파괴, 리깅과 GLB, 타격감과 장르별 설계, 효과음 303개, 반 전체 퀴즈 게임, 수업 게이미피케이션 설계
 
 ## 내 게임으로 개조
 

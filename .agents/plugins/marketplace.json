@@ -75,6 +75,90 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "voxel-engine-kit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/voxel-engine-kit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "voxel-art",
+      "source": {
+        "source": "local",
+        "path": "./plugins/voxel-art"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "gamedev-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gamedev-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "game-perf",
+      "source": {
+        "source": "local",
+        "path": "./plugins/game-perf"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "papercraft",
+      "source": {
+        "source": "local",
+        "path": "./plugins/papercraft"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "blender-voxel-export",
+      "source": {
+        "source": "local",
+        "path": "./plugins/blender-voxel-export"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "bevy-voxel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bevy-voxel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
     }
   ]
 }
