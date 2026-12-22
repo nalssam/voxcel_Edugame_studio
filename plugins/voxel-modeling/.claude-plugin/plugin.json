@@ -1,0 +1,15 @@
+{
+  "name": "voxel-modeling",
+  "version": "0.1.0",
+  "description": "말이나 그림으로 복셀 모형(.vox)을 코드로 만들고 미리보기와 검사를 하는 스킬",
+  "author": {
+    "name": "Festus26"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "voxel",
+    "magicavoxel",
+    "modeling"
+  ]
+}

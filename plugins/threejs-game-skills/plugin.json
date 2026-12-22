@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "threejs-game-skills",
+  "version": "0.1.0",
+  "description": "Three.js 게임의 기획, 조작감, 그래픽, 이펙트, UI, 디버깅, 출시 점검 스킬 일곱 가지",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "threejs",
+    "game",
+    "webgl"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Three.js Game Skills",
+        "shortDescription": "Three.js 게임 제작 전 과정",
+        "developerName": "Majid Manzarpour",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

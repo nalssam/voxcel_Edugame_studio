@@ -1,0 +1,15 @@
+{
+  "name": "voxel-edu-kit",
+  "version": "0.1.0",
+  "description": "복셀 스타일 입히기와 수업 게이미피케이션 설계 스킬 두 가지",
+  "author": {
+    "name": "nalssam"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "keywords": [
+    "voxel",
+    "gamification",
+    "teacher",
+    "korean"
+  ]
+}

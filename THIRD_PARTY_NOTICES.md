@@ -8,5 +8,10 @@
 | Pretendard Variable 1.3.9 | SIL Open Font License 1.1 · [OFL.txt](assets/fonts/pretendard-1.3.9/OFL.txt) |
 | Jua | SIL Open Font License 1.1 · [OFL.txt](assets/fonts/jua-v18/OFL.txt) |
 | OpenAI Game Studio 스킬과 참고 자료 | MIT · [출처](plugins/voxel-edugame-studio/UPSTREAM.md) · [LICENSE](plugins/voxel-edugame-studio/LICENSE) |
+| threejs-game-skills (스킬 7개) | MIT · [출처](plugins/threejs-game-skills/UPSTREAM.md) · [LICENSE](plugins/threejs-game-skills/LICENSE) |
+| voxel-modeling | MIT · [출처](plugins/voxel-modeling/UPSTREAM.md) · [LICENSE](plugins/voxel-modeling/LICENSE) |
+| plinkfx 코드와 스킬 | MIT · [출처](plugins/plinkfx/UPSTREAM.md) · [LICENSE](plugins/plinkfx/LICENSE) |
+| plinkfx 소리 정의 303개 | CC0 1.0 · [LICENSE-SOUNDS](plugins/plinkfx/LICENSE-SOUNDS) |
+| Lesson in Game | MIT · [출처](plugins/lesson-in-game/UPSTREAM.md) · [LICENSE](plugins/lesson-in-game/LICENSE) |
 
 독서숲마을에서 이식한 자체 코드, 시각 에셋, 문항과 이 스타터에 대해 별도의 공개 재배포 라이선스를 지정하지 않았습니다. 새 저장소를 공개할 때 다른 사람이 수정하거나 재배포할 수 있는 범위를 정해 주세요.

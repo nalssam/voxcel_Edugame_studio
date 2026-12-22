@@ -11,5 +11,11 @@
 | Three.js 구현·최적화 | [three-webgl-game](plugins/voxel-edugame-studio/skills/three-webgl-game/SKILL.md) |
 | 모바일 HUD와 UI | [game-ui-frontend](plugins/voxel-edugame-studio/skills/game-ui-frontend/SKILL.md) |
 | 실제 브라우저 플레이 검수 | [game-playtest](plugins/voxel-edugame-studio/skills/game-playtest/SKILL.md) |
+| 복셀 스타일 입히기 | [voxel-style](plugins/voxel-edu-kit/skills/voxel-style/SKILL.md) |
+| 복셀 모형(.vox) 제작 | [voxel-modeling](plugins/voxel-modeling/skills/voxel-modeling/SKILL.md) |
+| 별도의 새 Three.js 게임 프로젝트 | [threejs-game-director](plugins/threejs-game-skills/skills/threejs-game-director/SKILL.md) |
+| 효과음 | [plinkfx](plugins/plinkfx/skills/plinkfx/SKILL.md) |
+| 수업 게이미피케이션 설계 | [gamify-plan](plugins/voxel-edu-kit/skills/gamify-plan/SKILL.md) |
+| 반 전체 실시간 퀴즈 | [create-game](plugins/lesson-in-game/skills/create-game/SKILL.md) |
 
 필요한 SKILL.md가 자동으로 로드되지 않는 도구에서는 위 파일을 직접 읽고 적용합니다. 새 게임은 src/games/에 구현하고 src/catalog.js에 등록합니다. 마지막에는 npm run check, npm run build와 실제 브라우저 실행을 확인합니다.

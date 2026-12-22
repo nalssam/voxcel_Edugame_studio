@@ -1,0 +1,46 @@
+{
+  "name": "nalssam-voxel",
+  "description": "날쌤의 복셀 에듀게임 스튜디오: 복셀 스타일, 게임 제작, 효과음, 수업 게이미피케이션 스킬 모음",
+  "owner": {
+    "name": "nalssam(날쌤)"
+  },
+  "plugins": [
+    {
+      "name": "voxel-edugame-studio",
+      "source": "./plugins/voxel-edugame-studio",
+      "description": "복셀 웹 게임의 기획, Three.js 구현, UI, 플레이테스트를 위한 Game Studio 스킬 다섯 가지",
+      "version": "0.1.0",
+      "strict": false
+    },
+    {
+      "name": "voxel-edu-kit",
+      "source": "./plugins/voxel-edu-kit",
+      "description": "복셀 스타일 입히기와 수업 게이미피케이션 설계 스킬 두 가지",
+      "version": "0.1.0"
+    },
+    {
+      "name": "voxel-modeling",
+      "source": "./plugins/voxel-modeling",
+      "description": "말이나 그림으로 복셀 모형(.vox)을 코드로 만들고 미리보기와 검사를 하는 스킬",
+      "version": "0.1.0"
+    },
+    {
+      "name": "threejs-game-skills",
+      "source": "./plugins/threejs-game-skills",
+      "description": "Three.js 게임의 기획, 조작감, 그래픽, 이펙트, UI, 디버깅, 출시 점검 스킬 일곱 가지",
+      "version": "0.1.0"
+    },
+    {
+      "name": "plinkfx",
+      "source": "./plugins/plinkfx",
+      "description": "코드로 만든 게임 효과음 303개와 효과음 제작 스킬",
+      "version": "0.3.0"
+    },
+    {
+      "name": "lesson-in-game",
+      "source": "./plugins/lesson-in-game",
+      "description": "수업 내용을 학생들이 QR로 들어오는 반 전체 실시간 퀴즈 게임으로 만드는 스킬 네 가지",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -15,6 +15,66 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "voxel-edu-kit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/voxel-edu-kit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "voxel-modeling",
+      "source": {
+        "source": "local",
+        "path": "./plugins/voxel-modeling"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "threejs-game-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/threejs-game-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "plinkfx",
+      "source": {
+        "source": "local",
+        "path": "./plugins/plinkfx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "lesson-in-game",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lesson-in-game"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
     }
   ]
 }
