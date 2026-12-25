@@ -1,0 +1,15 @@
+{
+  "name": "agent-sprite-forge",
+  "version": "1.0.0",
+  "description": "캐릭터와 이펙트 스프라이트, 2D 맵, 영상으로 만든 동작, 코드로 그린 도트 그림을 만드는 스킬 다섯 가지",
+  "author": {
+    "name": "0x0funky"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "sprite",
+    "pixel-art",
+    "tilemap"
+  ]
+}

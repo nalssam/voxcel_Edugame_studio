@@ -1,0 +1,15 @@
+{
+  "name": "pixel-art-sprites",
+  "version": "0.1.0",
+  "description": "도트 찍기, 팔레트, 걷기 동작, 타일, 정수 배율을 다루는 픽셀 아트 스킬",
+  "author": {
+    "name": "Vibeship, omer-metin"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pixel-art",
+    "sprite",
+    "palette"
+  ]
+}

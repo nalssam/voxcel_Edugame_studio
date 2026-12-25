@@ -89,6 +89,24 @@
       "source": "./plugins/bevy-voxel",
       "description": "Bevy 엔진의 복셀 데이터, 청크 메싱, 다시 그리기 관리 스킬 세 가지",
       "version": "0.1.0"
+    },
+    {
+      "name": "agent-sprite-forge",
+      "source": "./plugins/agent-sprite-forge",
+      "description": "캐릭터와 이펙트 스프라이트, 2D 맵, 영상으로 만든 동작, 코드로 그린 도트 그림을 만드는 스킬 다섯 가지",
+      "version": "1.0.0"
+    },
+    {
+      "name": "sprite-gen",
+      "source": "./plugins/sprite-gen",
+      "description": "캐릭터 그림 한 장으로 걷기, 공격 같은 동작을 투명 배경 스프라이트 시트로 만드는 스킬",
+      "version": "4.7.0"
+    },
+    {
+      "name": "pixel-art-sprites",
+      "source": "./plugins/pixel-art-sprites",
+      "description": "도트 찍기, 팔레트, 걷기 동작, 타일, 정수 배율을 다루는 픽셀 아트 스킬",
+      "version": "0.1.0"
     }
   ]
 }

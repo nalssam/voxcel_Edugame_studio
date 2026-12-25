@@ -20,6 +20,9 @@
 | Claude Code Game Studios 에이전트 17개 | MIT · [출처](plugins/game-studio-agents/UPSTREAM.md) · [LICENSE](plugins/game-studio-agents/LICENSE) |
 | Blender 스킬 6개 | MIT · [출처](plugins/blender-voxel-export/UPSTREAM.md) · [LICENSE](plugins/blender-voxel-export/LICENSE) |
 | Bevy 복셀 스킬 3개 | MIT · [출처](plugins/bevy-voxel/UPSTREAM.md) · [LICENSE](plugins/bevy-voxel/LICENSE) |
+| Agent Sprite Forge (스킬 5개) | MIT · [출처](plugins/agent-sprite-forge/UPSTREAM.md) · [LICENSE](plugins/agent-sprite-forge/LICENSE) · [고지](plugins/agent-sprite-forge/THIRD_PARTY_NOTICES.md) |
+| sprite-gen | Apache-2.0 · [출처](plugins/sprite-gen/UPSTREAM.md) · [LICENSE](plugins/sprite-gen/LICENSE) · [NOTICE](plugins/sprite-gen/NOTICE) |
+| pixel-art-sprites | Apache-2.0 · [출처](plugins/pixel-art-sprites/UPSTREAM.md) · [LICENSE](plugins/pixel-art-sprites/LICENSE) |
 | 미코노스 섬 프롬프트 | MIT · [출처](docs/prompts/mykonos-island/README.md) · [LICENSE](docs/prompts/mykonos-island/LICENSE) |
 
 독서숲마을에서 이식한 자체 코드, 시각 에셋, 문항과 이 스타터에 대해 별도의 공개 재배포 라이선스를 지정하지 않았습니다. 새 저장소를 공개할 때 다른 사람이 수정하거나 재배포할 수 있는 범위를 정해 주세요.

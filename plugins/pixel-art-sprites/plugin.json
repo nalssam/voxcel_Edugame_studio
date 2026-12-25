@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pixel-art-sprites",
+  "version": "0.1.0",
+  "description": "도트 찍기, 팔레트, 걷기 동작, 타일, 정수 배율을 다루는 픽셀 아트 스킬",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pixel-art",
+    "sprite",
+    "palette"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pixel Art Sprites",
+        "shortDescription": "도트 그림과 팔레트 설계",
+        "developerName": "Vibeship, omer-metin",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

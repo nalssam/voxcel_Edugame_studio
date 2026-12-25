@@ -18,6 +18,9 @@
 | [game-studio-agents](../plugins/game-studio-agents) | 기획, 레벨, 아트, 사운드, 접근성 담당 에이전트 17명 | [날쌤 포크](https://github.com/nalssam/Claude-Code-Game-Studios) | MIT |
 | [blender-voxel-export](../plugins/blender-voxel-export) | Blender 리깅, 애니메이션, GLB·FBX 내보내기 스킬 6개 | [EL4CTEO](https://github.com/EL4CTEO/blender-skills) | MIT |
 | [bevy-voxel](../plugins/bevy-voxel) | Bevy 엔진용 복셀 데이터와 청크 메싱 스킬 3개 | [chrisgliddon](https://github.com/chrisgliddon/bevy-skills) | MIT |
+| [agent-sprite-forge](../plugins/agent-sprite-forge) | 스프라이트, 2D 맵, 영상으로 만든 동작, 코드로 그린 도트 그림 스킬 5개 | [날쌤 포크](https://github.com/nalssam/agent-sprite-forge) | MIT |
+| [sprite-gen](../plugins/sprite-gen) | 캐릭터 그림 한 장으로 투명 배경 동작 시트 만들기 | [aldegad](https://github.com/aldegad/sprite-gen) | Apache-2.0 |
+| [pixel-art-sprites](../plugins/pixel-art-sprites) | 도트 찍기, 팔레트, 동작 프레임, 타일 | [omer-metin](https://github.com/omer-metin/skills-for-antigravity) | Apache-2.0 |
 | [미코노스 프롬프트](prompts/mykonos-island) | 섬마을 짓기 게임을 만드는 영문 프롬프트 | [boona13](https://github.com/boona13/mykonos-island-voxels) | MIT |
 | [lesson-in-game](../plugins/lesson-in-game) | 학생들이 QR로 들어오는 반 전체 퀴즈 게임 | [OleksiiDotsenko](https://github.com/OleksiiDotsenko/lesson-in-game) | MIT |
 
@@ -31,6 +34,7 @@
 | 청크 로딩, 충돌, 파괴 | [voxel-world](../plugins/voxel-engine-kit/skills/voxel-world/SKILL.md) |
 | 히트스톱, 카메라 흔들림, 소리 | [game-feel](../plugins/gamedev-skills/skills/game-feel/SKILL.md), 효과음은 [plinkfx](../plugins/plinkfx/skills/plinkfx/SKILL.md) |
 | 수업 목표와 게임 연결 | [gamify-plan](../plugins/voxel-edu-kit/skills/gamify-plan/SKILL.md) |
+| 픽셀 스타일 캐릭터와 스프라이트 시트 | 도트와 팔레트 요령은 [pixel-art-sprites](../plugins/pixel-art-sprites/skills/pixel-art-sprites/SKILL.md), 새로 그리기는 [generate2dsprite](../plugins/agent-sprite-forge/skills/generate2dsprite/SKILL.md), 있는 그림을 움직이기는 [sprite-gen](../plugins/sprite-gen/skills/sprite-gen/SKILL.md) |
 
 ## 링크로 연결한 것
 
@@ -64,4 +68,5 @@ Codex에서는 저장소 루트에서 `codex plugin marketplace add .`를 실행
 - gamedev-skills와 threejs-game-skills는 다루는 범위가 겹칩니다. 이 스튜디오의 게임을 고칠 때는 처음부터 있던 [Game Studio 스킬](skills.md)을 먼저 쓰고, 모자란 주제만 골라 씁니다.
 - plinkfx의 명령줄 도구와 lesson-in-game의 서버는 처음 쓸 때 npm에서 패키지를 내려받습니다.
 - lesson-in-game의 화면 글은 영어와 우크라이나어만 있습니다. 문제는 한국어로 쓸 수 있습니다.
+- agent-sprite-forge와 sprite-gen은 그림을 외부 서비스로 만들어 구독 사용량이나 요금이 듭니다. agent-sprite-forge는 API 키가 설정돼 있으면 그림마다 묻지 않고 씁니다. 쓰기 전에 [agent-sprite-forge 비용](../plugins/agent-sprite-forge/UPSTREAM.md)과 [sprite-gen 비용](../plugins/sprite-gen/UPSTREAM.md)을 봅니다.
 - 내려받기 ZIP 두 개에는 이 재료가 들어 있지 않습니다.
