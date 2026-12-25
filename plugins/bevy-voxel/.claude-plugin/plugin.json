@@ -1,0 +1,15 @@
+{
+  "name": "bevy-voxel",
+  "version": "0.1.0",
+  "description": "Bevy 엔진의 복셀 데이터, 청크 메싱, 다시 그리기 관리 스킬 세 가지",
+  "author": {
+    "name": "Chris Gliddon"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "bevy",
+    "voxel",
+    "rust"
+  ]
+}

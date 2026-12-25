@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "voxel-modeling",
+  "version": "0.1.0",
+  "description": "말이나 그림으로 복셀 모형(.vox)을 코드로 만들고 미리보기와 검사를 하는 스킬",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "voxel",
+    "magicavoxel",
+    "modeling"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Voxel Modeling",
+        "shortDescription": "복셀 모형 제작과 검사",
+        "developerName": "Festus26",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "voxel-art",
+  "version": "0.1.0",
+  "description": "팔레트, 해상도, 실루엣, 프레임 애니메이션, 메시 변환, 엔진 연동을 다루는 복셀 아트 스킬",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "voxel",
+    "magicavoxel",
+    "palette"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Voxel Art",
+        "shortDescription": "팔레트와 복셀 모형 설계",
+        "developerName": "Vibeship, omer-metin",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

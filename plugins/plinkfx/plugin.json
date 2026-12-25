@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "plinkfx",
+  "version": "0.3.0",
+  "description": "코드로 만든 게임 효과음 303개와 효과음 제작 스킬",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "sound-effects",
+    "audio",
+    "game"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "plinkfx 효과음",
+        "shortDescription": "게임 효과음 303개",
+        "developerName": "Maximilian Feix",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

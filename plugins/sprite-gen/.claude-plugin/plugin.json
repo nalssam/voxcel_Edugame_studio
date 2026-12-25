@@ -1,0 +1,15 @@
+{
+  "name": "sprite-gen",
+  "version": "4.7.0",
+  "description": "캐릭터 그림 한 장으로 걷기, 공격 같은 동작을 투명 배경 스프라이트 시트로 만드는 스킬",
+  "author": {
+    "name": "Alex Kim"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "sprite",
+    "animation",
+    "spritesheet"
+  ]
+}

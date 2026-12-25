@@ -1,0 +1,15 @@
+{
+  "name": "game-perf",
+  "version": "1.0.0",
+  "description": "웹 게임 코드에서 프레임이 떨어지는 패턴 10가지를 찾아 고치는 스킬",
+  "author": {
+    "name": "Andrew Kim"
+  },
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "performance",
+    "frame-drop",
+    "threejs"
+  ]
+}

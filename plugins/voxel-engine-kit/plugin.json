@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "voxel-engine-kit",
+  "version": "0.1.0",
+  "description": "복셀 메싱과 프레임 분석, 청크·충돌·파괴, 부품 리깅과 GLB 내보내기 스킬 세 가지",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "keywords": [
+    "voxel",
+    "meshing",
+    "chunk",
+    "glb",
+    "korean"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "복셀 엔진 키트",
+        "shortDescription": "메싱·청크·리깅 코드",
+        "developerName": "nalssam",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}

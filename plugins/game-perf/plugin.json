@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "game-perf",
+  "version": "1.0.0",
+  "description": "웹 게임 코드에서 프레임이 떨어지는 패턴 10가지를 찾아 고치는 스킬",
+  "repository": "https://github.com/nalssam/voxcel_Edugame_studio",
+  "license": "MIT",
+  "keywords": [
+    "performance",
+    "frame-drop",
+    "threejs"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Game Perf",
+        "shortDescription": "프레임 드랍 점검",
+        "developerName": "Andrew Kim",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}
